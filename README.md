@@ -1,11 +1,13 @@
 # Zenrows for Claude
 
-Live web data for Claude. This plugin connects Claude to the Zenrows MCP server, so Claude can fetch the current content of any public page, pull structured fields from it, crawl a site from one start URL, run batch jobs over many URLs, and drive a hosted browser for pages that need clicks, forms or pagination. It also adds skills that tell Claude which Zenrows tool fits each task and how to keep requests efficient.
+> Generated from [ZenRows/zenrows-integrations](https://github.com/ZenRows/zenrows-integrations/tree/main/dist/claude), released as claude-v0.2.0. Open issues and pull requests there; changes made here are overwritten.
+
+Live web data: fetch any public page as Markdown, HTML or text, pull structured fields from it as JSON, run batch jobs over many URLs, crawl a site from one start URL and drive a hosted browser for pages that need clicks, forms or pagination, with proxies, JavaScript rendering and anti-bot protection handled by Zenrows. This plugin connects Claude to the Zenrows MCP server and adds skills that tell Claude which Zenrows tool fits each task and how to keep requests efficient.
 
 ## What you get
 
 - The Zenrows MCP server (`https://mcp.zenrows.com/mcp`). You sign in to your Zenrows account with OAuth; there is no API key to copy.
-- Nine skills:
+- Skills:
 
 | Skill | Use it for |
 |---|---|
@@ -28,7 +30,7 @@ A Zenrows account. Requests use credits on your Zenrows plan. You can [sign up h
 Install the plugin. In Claude Code:
 
 ```
-/plugin install zenrows --marketplace ZenRows/claude-zenrows
+/plugin install zenrows --marketplace ZenRows/zenrows-integrations
 ```
 
 Then sign in to Zenrows when Claude asks you to connect:
@@ -44,8 +46,9 @@ The plugin sends the URLs and options you ask Claude to fetch to Zenrows, which 
 
 ## Support
 
-- Documentation: [docs.zenrows.com/integrations/claude](https://docs.zenrows.com/integrations/claude)
-- Contact: [success@zenrows.com](mailto:success@zenrows.com)
+- Documentation: [docs.zenrows.com](https://docs.zenrows.com)
+- MCP server documentation: [docs.zenrows.com/mcp/overview](https://docs.zenrows.com/mcp/overview)
+- Contact: [integrations@zenrows.com](mailto:integrations@zenrows.com)
 
 ## License
 

@@ -2,16 +2,18 @@
   "name": "zenrows",
   "owner": {
     "name": "Zenrows",
-    "email": "success@zenrows.com"
+    "email": "integrations@zenrows.com"
   },
   "metadata": {
-    "description": "Zenrows for Claude: live web data through the Zenrows MCP server."
+    "description": "Zenrows for Claude: live web data through the Zenrows MCP server.",
+    "version": "0.2.0"
   },
   "plugins": [
     {
       "name": "zenrows",
-      "source": "./",
-      "description": "Live web data for Claude: fetch pages, extract structured data, crawl sites, run batch jobs and drive hosted browser sessions through the Zenrows MCP server."
+      "description": "Live web data for Claude: fetch pages, extract structured data, crawl sites, run batch jobs and drive hosted browser sessions through the Zenrows MCP server.",
+      "version": "0.2.0",
+      "source": "./"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
   "name": "zenrows",
   "displayName": "Zenrows",
-  "version": "0.1.6",
-  "description": "Live web data for Claude: fetch pages, extract structured data, crawl sites, run batch jobs and drive hosted browser sessions through the Zenrows MCP server.",
+  "version": "0.2.0",
+  "description": "Live web data: fetch any public page as Markdown, HTML or text, pull structured fields from it as JSON, run batch jobs over many URLs, crawl a site from one start URL and drive a hosted browser for pages that need clicks, forms or pagination, with proxies, JavaScript rendering and anti-bot protection handled by Zenrows.",
   "author": {
     "name": "Zenrows",
-    "email": "success@zenrows.com",
+    "email": "integrations@zenrows.com",
     "url": "https://www.zenrows.com"
   },
   "homepage": "https://docs.zenrows.com",
@@ -13,9 +13,15 @@
   "supportUrl": "https://www.zenrows.com/contact",
   "privacyPolicyUrl": "https://www.zenrows.com/legal/privacy",
   "termsOfServiceUrl": "https://www.zenrows.com/legal/terms",
-  "repository": "https://github.com/ZenRows/claude-zenrows",
+  "repository": "https://github.com/ZenRows/zenrows-integrations",
   "license": "MIT",
-  "keywords": ["web-scraping", "data-extraction", "browser-automation", "mcp", "zenrows"],
+  "keywords": [
+    "web-scraping",
+    "data-extraction",
+    "browser-automation",
+    "mcp",
+    "zenrows"
+  ],
   "icon": "./assets/logo.png",
   "mcpServers": "./.mcp.json"
 }
